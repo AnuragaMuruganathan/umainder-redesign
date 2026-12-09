@@ -1,0 +1,35 @@
+{
+  "site": "umainder",
+  "originalUrl": "https://umainder.com/",
+  "originalDomain": "umainder.com",
+  "siteType": "single-page",
+  "industry": "healer",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Caudex", "allowed": ["Caudex"], "maxFamilies": 1 },
+  "colours": { "brand": ["#7D2325", "#E4D2D3"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#29 Monochromatic UI"],
+    "layout": ["#63 Split-Screen Layout", "#61 Magazine Grid"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Original inner pages are mostly empty, so the redesign is one page with anchors.",
+    "Sticky solid header chosen for one-page navigation; sections are 100svh minus header.",
+    "User: spacing between tiles/sections no more than 5px; no play/pause buttons; no slide numbers.",
+    "Press PDFs live on umainder.com; not linked (no links to original site) and not copied (storage)."
+  ]
+}

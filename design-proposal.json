@@ -1,0 +1,13 @@
+{
+  "site": "umainder",
+  "industry": "healer",
+  "style": { "primary": "#11 Dark Luxury", "supporting": ["#29 Monochromatic UI"], "layout": ["#63 Split-Screen Layout", "#61 Magazine Grid"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"] },
+  "fonts": ["Caudex"],
+  "palette": ["#7D2325", "#E4D2D3", "#141011", "#F6F1EC"],
+  "hero": "split screen: ink panel left with kinetic Namaste and logo star, black-and-white crossfading portraits right",
+  "sections": ["split hero", "three-column about with Sanskrit verse panel", "offerings index over temple photo with switching portrait", "press feature + moving press strip", "maroon testimony with panoramic class photo", "videos and journal mosaic", "contact split with form", "compact ivory footer"],
+  "motifs": ["four-point star ornament from the UMA logo"],
+  "components": ["OfferingIndex", "PressMarquee", "QuoteCarousel", "VideoFacade", "KineticHeading"],
+  "header": "sticky solid ivory, logo left, menu right",
+  "footer": "compact ivory: logo, links, gratitude line, copyright"
+}
