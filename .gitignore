@@ -49,3 +49,6 @@ next-env.d.ts
 /audit
 /test-results
 *.log
+
+.vercel
+.env*
